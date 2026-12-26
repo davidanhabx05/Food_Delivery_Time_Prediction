@@ -1,0 +1,51 @@
+{
+  "model_name": "Decision Tree",
+  "estimator": "DecisionTreeRegressor(max_depth=10, min_samples_leaf=20, random_state=42)",
+  "scale_numeric": false,
+  "use_prep_time": true,
+  "random_state": 42,
+  "validation_size": 0.2,
+  "n_train": 36474,
+  "n_valid": 9119,
+  "features": [
+    "Delivery_person_Age",
+    "Delivery_person_Ratings",
+    "Weatherconditions",
+    "Vehicle_condition",
+    "Type_of_order",
+    "Type_of_vehicle",
+    "multiple_deliveries",
+    "City",
+    "distance_km",
+    "prep_time_min",
+    "order_hour",
+    "order_hour_sin",
+    "order_hour_cos",
+    "is_peak_hour",
+    "day_of_week",
+    "is_weekend",
+    "traffic_level",
+    "festival",
+    "city_code"
+  ],
+  "train_time_seconds": 0.436,
+  "validation_metrics": {
+    "MAE": 3.41831735363474,
+    "MSE": 18.860326938826173,
+    "RMSE": 4.342847791349148,
+    "R2": 0.7848913350295762,
+    "MAPE (%)": 14.856999879050575,
+    "MedAE": 2.8518518518518547
+  },
+  "train_metrics": {
+    "MAE": 3.3013409963855875,
+    "MSE": 17.965155271912113,
+    "RMSE": 4.238532207251953,
+    "R2": 0.7961923114313635,
+    "MAPE (%)": 14.365031810413367,
+    "MedAE": 2.724137931034484
+  },
+  "python_version": "3.14.3",
+  "sklearn_version": "1.9.1",
+  "timestamp": "2026-12-26T17:04:28"
+}

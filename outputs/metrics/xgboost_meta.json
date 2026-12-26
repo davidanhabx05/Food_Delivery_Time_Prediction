@@ -1,0 +1,51 @@
+{
+  "model_name": "XGBoost",
+  "estimator": "XGBRegressor(base_score=None, booster=None, callbacks=None,\n             colsample_bylevel=None, colsample_bynode=None,\n             colsample_bytree=0.8, device=None, early_stopping_rounds=None,\n             enable_categorical=True, eval_metric=None, feature_types=None,\n             feature_weights=None, gamma=None, grow_policy=None,\n             importance_type=None, interaction_constraints=None,\n             learning_rate=0.05, max_bin=None, max_cat_threshold=None,\n             max_cat_to_onehot=None, max_delta_step=None, max_depth=7,\n             max_leaves=None, min_child_weight=None, missing=nan,\n             monotone_constraints=None, multi_strategy=None, n_estimators=400,\n             n_jobs=-1, num_parallel_tree=None, ...)",
+  "scale_numeric": false,
+  "use_prep_time": true,
+  "random_state": 42,
+  "validation_size": 0.2,
+  "n_train": 36474,
+  "n_valid": 9119,
+  "features": [
+    "Delivery_person_Age",
+    "Delivery_person_Ratings",
+    "Weatherconditions",
+    "Vehicle_condition",
+    "Type_of_order",
+    "Type_of_vehicle",
+    "multiple_deliveries",
+    "City",
+    "distance_km",
+    "prep_time_min",
+    "order_hour",
+    "order_hour_sin",
+    "order_hour_cos",
+    "is_peak_hour",
+    "day_of_week",
+    "is_weekend",
+    "traffic_level",
+    "festival",
+    "city_code"
+  ],
+  "train_time_seconds": 2.058,
+  "validation_metrics": {
+    "MAE": 3.2304169889839742,
+    "MSE": 16.420245668304535,
+    "RMSE": 4.052190231011439,
+    "R2": 0.8127213204918491,
+    "MAPE (%)": 14.063253091140679,
+    "MedAE": 2.825885772705078
+  },
+  "train_metrics": {
+    "MAE": 2.6412146517782937,
+    "MSE": 11.120118162279446,
+    "RMSE": 3.3346841173159785,
+    "R2": 0.8738465910835922,
+    "MAPE (%)": 11.580865411052926,
+    "MedAE": 2.2423911094665527
+  },
+  "python_version": "3.14.3",
+  "sklearn_version": "1.9.1",
+  "timestamp": "2026-12-26T17:05:03"
+}
